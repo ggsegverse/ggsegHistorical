@@ -1,6 +1,6 @@
 Package: ggsegHistorical
 Title: Historical Brain Atlases for the 'ggseg' Ecosystem
-Version: 1.0.1
+Version: 1.0.2
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -16,7 +16,7 @@ Encoding: UTF-8
 Depends:
     R (>= 3.5)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 Suggests:
     ggseg,
     ggseg3d,
