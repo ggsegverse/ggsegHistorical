@@ -1,4 +1,4 @@
-# ggsegHistorical 1.0.2
+# ggsegHistorical 2.0.0
 
 * `brodmann`, `campbell`, `economo`, `flechsig`, `kleist` and `smith` are
   rebuilt with the current ggseg.extra pipeline as S7 `ggseg_atlas` objects;
