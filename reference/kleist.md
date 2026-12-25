@@ -65,17 +65,17 @@ kleist()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi   region       label
-#> 1  left K1_3a_3b lh_K1_3a_3b
-#> 2  left       K2       lh_K2
-#> 3  left       K4       lh_K4
-#> 4  left       K5       lh_K5
-#> 5  left     K6aa     lh_K6aa
-#> 6  left   K6ab_1   lh_K6ab_1
-#> 7  left   K6ab_2   lh_K6ab_2
-#> 8  left       K7       lh_K7
-#> 9  left     K8_1     lh_K8_1
-#> 10 left     K8_2     lh_K8_2
+#>    hemi   region       label  display
+#> 1  left k1 3a 3b lh_K1_3a_3b K1_3a_3b
+#> 2  left       k2       lh_K2       K2
+#> 3  left       k4       lh_K4       K4
+#> 4  left       k5       lh_K5       K5
+#> 5  left     k6aa     lh_K6aa     K6aa
+#> 6  left   k6ab 1   lh_K6ab_1   K6ab_1
+#> 7  left   k6ab 2   lh_K6ab_2   K6ab_2
+#> 8  left       k7       lh_K7       K7
+#> 9  left     k8 1     lh_K8_1     K8_1
+#> 10 left     k8 2     lh_K8_2     K8_2
 #> ... with 88 more rows
 plot(kleist())
 ```

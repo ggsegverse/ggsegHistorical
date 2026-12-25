@@ -66,17 +66,17 @@ economo()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi               region                   label
-#> 1  left                  CT1                  lh_CT1
-#> 2  left        CT1_2_fro_inf        lh_CT1_2_fro_inf
-#> 3  left            CT1_2_mof            lh_CT1_2_mof
-#> 4  left CT1_2_pref_ins_postc lh_CT1_2_pref_ins_postc
-#> 5  left           CT1_2_temp           lh_CT1_2_temp
-#> 6  left              CT2_fro              lh_CT2_fro
-#> 7  left              CT2_par              lh_CT2_par
-#> 8  left              CT3_fro              lh_CT3_fro
-#> 9  left              CT3_par              lh_CT3_par
-#> 10 left              CT4_occ              lh_CT4_occ
+#>    hemi               region                   label              display
+#> 1  left                  ct1                  lh_CT1                  CT1
+#> 2  left        ct1 2 fro inf        lh_CT1_2_fro_inf        CT1_2_fro_inf
+#> 3  left            ct1 2 mof            lh_CT1_2_mof            CT1_2_mof
+#> 4  left ct1 2 pref ins postc lh_CT1_2_pref_ins_postc CT1_2_pref_ins_postc
+#> 5  left           ct1 2 temp           lh_CT1_2_temp           CT1_2_temp
+#> 6  left              ct2 fro              lh_CT2_fro              CT2_fro
+#> 7  left              ct2 par              lh_CT2_par              CT2_par
+#> 8  left              ct3 fro              lh_CT3_fro              CT3_fro
+#> 9  left              ct3 par              lh_CT3_par              CT3_par
+#> 10 left              ct4 occ              lh_CT4_occ              CT4_occ
 #> ... with 20 more rows
 plot(economo())
 ```

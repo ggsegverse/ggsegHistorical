@@ -65,17 +65,17 @@ brodmann()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi region    label
-#> 1  left  BA1_3 lh_BA1_3
-#> 2  left    BA2   lh_BA2
-#> 3  left    BA4   lh_BA4
-#> 4  left    BA5   lh_BA5
-#> 5  left    BA6   lh_BA6
-#> 6  left    BA7   lh_BA7
-#> 7  left    BA8   lh_BA8
-#> 8  left    BA9   lh_BA9
-#> 9  left   BA10  lh_BA10
-#> 10 left   BA11  lh_BA11
+#>    hemi region    label display
+#> 1  left  ba1 3 lh_BA1_3   BA1_3
+#> 2  left    ba2   lh_BA2     BA2
+#> 3  left    ba4   lh_BA4     BA4
+#> 4  left    ba5   lh_BA5     BA5
+#> 5  left    ba6   lh_BA6     BA6
+#> 6  left    ba7   lh_BA7     BA7
+#> 7  left    ba8   lh_BA8     BA8
+#> 8  left    ba9   lh_BA9     BA9
+#> 9  left   ba10  lh_BA10    BA10
+#> 10 left   ba11  lh_BA11    BA11
 #> ... with 68 more rows
 plot(brodmann())
 ```

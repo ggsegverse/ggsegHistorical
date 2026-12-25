@@ -65,17 +65,17 @@ campbell()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi            region                label
-#> 1  left        prefrontal        lh_prefrontal
-#> 2  left           frontal           lh_frontal
-#> 3  left  inter_precentral  lh_inter_precentral
-#> 4  left        precentral        lh_precentral
-#> 5  left       postcentral       lh_postcentral
-#> 6  left inter_postcentral lh_inter_postcentral
-#> 7  left          parietal          lh_parietal
-#> 8  left      visuopsychic      lh_visuopsychic
-#> 9  left      visuosensory      lh_visuosensory
-#> 10 left          temporal          lh_temporal
+#>    hemi            region                label           display
+#> 1  left        prefrontal        lh_prefrontal        prefrontal
+#> 2  left           frontal           lh_frontal           frontal
+#> 3  left  inter precentral  lh_inter_precentral  inter_precentral
+#> 4  left        precentral        lh_precentral        precentral
+#> 5  left       postcentral       lh_postcentral       postcentral
+#> 6  left inter postcentral lh_inter_postcentral inter_postcentral
+#> 7  left          parietal          lh_parietal          parietal
+#> 8  left      visuopsychic      lh_visuopsychic      visuopsychic
+#> 9  left      visuosensory      lh_visuosensory      visuosensory
+#> 10 left          temporal          lh_temporal          temporal
 #> ... with 24 more rows
 plot(campbell())
 ```

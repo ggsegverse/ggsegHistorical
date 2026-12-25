@@ -67,17 +67,17 @@ smith()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi  region      label
-#> 1  left callosA lh_callosA
-#> 2  left callosB lh_callosB
-#> 3  left callosC lh_callosC
-#> 4  left callosD lh_callosD
-#> 5  left    froB    lh_froB
-#> 6  left    froC    lh_froC
-#> 7  left    froD    lh_froD
-#> 8  left  froinf  lh_froinf
-#> 9  left  froint  lh_froint
-#> 10 left frointB lh_frointB
+#>    hemi  region      label display
+#> 1  left callosa lh_callosA callosA
+#> 2  left callosb lh_callosB callosB
+#> 3  left callosc lh_callosC callosC
+#> 4  left callosd lh_callosD callosD
+#> 5  left    frob    lh_froB    froB
+#> 6  left    froc    lh_froC    froC
+#> 7  left    frod    lh_froD    froD
+#> 8  left  froinf  lh_froinf  froinf
+#> 9  left  froint  lh_froint  froint
+#> 10 left frointb lh_frointB frointB
 #> ... with 78 more rows
 plot(smith())
 ```

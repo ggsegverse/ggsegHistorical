@@ -11,13 +11,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegHistorical/blob/main/DESCRIPTION)
 
 Mowinckel A (2026). *ggsegHistorical: Historical Brain Atlases for the
-'ggseg' Ecosystem*. R package version 1.0.1,
+'ggseg' Ecosystem*. R package version 2.0.0,
 <https://github.com/ggsegverse/ggsegHistorical>.
 
     @Manual{,
       title = {ggsegHistorical: Historical Brain Atlases for the 'ggseg' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
-      note = {R package version 1.0.1},
+      note = {R package version 2.0.0},
       url = {https://github.com/ggsegverse/ggsegHistorical},
     }

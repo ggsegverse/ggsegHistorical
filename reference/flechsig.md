@@ -60,22 +60,22 @@ flechsig()
 #> Type: cortical
 #> Regions: 46
 #> Hemispheres: left, right
-#> Views: inferior, lateral, superior, medial
+#> Views: inferior, lateral, medial, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi region   label
-#> 1  left     F2   lh_F2
-#> 2  left     F3   lh_F3
-#> 3  left     F4   lh_F4
-#> 4  left     F5   lh_F5
-#> 5  left     F6   lh_F6
-#> 6  left     F7   lh_F7
-#> 7  left     F8   lh_F8
-#> 8  left     F9   lh_F9
-#> 9  left    F10  lh_F10
-#> 10 left   F10x lh_F10x
+#>    hemi region   label display
+#> 1  left     f2   lh_F2      F2
+#> 2  left     f3   lh_F3      F3
+#> 3  left     f4   lh_F4      F4
+#> 4  left     f5   lh_F5      F5
+#> 5  left     f6   lh_F6      F6
+#> 6  left     f7   lh_F7      F7
+#> 7  left     f8   lh_F8      F8
+#> 8  left     f9   lh_F9      F9
+#> 9  left    f10  lh_F10     F10
+#> 10 left   f10x lh_F10x    F10x
 #> ... with 82 more rows
 plot(flechsig())
 ```
