@@ -57,6 +57,7 @@ pak::pak("ggsegverse/ggsegHistorical")
 ```{r}
 #| label: brodmann
 library(ggseg)
+library(ggseg.formats)
 library(ggsegHistorical)
 
 plot(brodmann())
