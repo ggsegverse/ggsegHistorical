@@ -50,7 +50,9 @@ for (nm in names(atlases)) {
     cleanup = FALSE
   )
   atlas <- do.call(create_cortical_from_annotation, args)
-  if (isTRUE(cfg$polish)) atlas <- atlas_polish(atlas, keep = 0.2)
+  if (isTRUE(cfg$polish)) {
+    atlas <- atlas_polish(atlas, keep = 0.2)
+  }
   atlas <- atlas_region_contextual(atlas, cfg$contextual, "label")
 
   cat("Created", nm, "atlas\n")
@@ -61,6 +63,13 @@ for (nm in names(atlases)) {
 list2env(results, envir = environment())
 
 usethis::use_data(
-  .brodmann, .campbell, .economo, .flechsig, .kleist, .smith,
-  overwrite = TRUE, compress = "xz", internal = TRUE
+  .brodmann,
+  .campbell,
+  .economo,
+  .flechsig,
+  .kleist,
+  .smith,
+  overwrite = TRUE,
+  compress = "xz",
+  internal = TRUE
 )
