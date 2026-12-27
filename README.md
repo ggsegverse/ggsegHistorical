@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegHistorical/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegHistorical/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegHistorical.png)](https://ggseg.r-universe.dev/ggsegHistorical)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegHistorical.png)](https://ggsegverse.r-universe.dev/ggsegHistorical)
 <!-- badges: end -->
 
 This package provides six historical cortical brain atlases digitally
@@ -18,11 +18,11 @@ al. (2021)](https://doi.org/10.1016/j.neuroimage.2021.118274) from the
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
