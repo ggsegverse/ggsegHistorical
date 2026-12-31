@@ -1,3 +1,7 @@
+# ggsegHistorical 2.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegHistorical 2.0.0
 
 * `brodmann`, `campbell`, `economo`, `flechsig`, `kleist` and `smith` are
