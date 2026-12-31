@@ -3,12 +3,12 @@
   "@type": "SoftwareSourceCode",
   "identifier": "ggsegHistorical",
   "description": "Six historical cortical brain atlases digitally reconstructed by Pijnenburg et al. (2021) <doi:10.1016/j.neuroimage.2021.118274> from the Dutch Connectome Lab. Includes Brodmann (1909), Campbell (1905), Economo & Koskinas (1925), Flechsig (1920), Kleist (1934), and Smith (1907). Each atlas provides a unified 'ggseg_atlas' object with both 2D polygon geometry and 3D vertex indices, for use with 'ggseg' and 'ggseg3d'.",
-  "name": "ggsegHistorical: Historical Brain Atlases for the 'ggseg' Ecosystem",
+  "name": "ggsegHistorical: Historical Brain Atlases for the 'ggsegverse' Ecosystem",
   "relatedLink": "https://ggsegverse.github.io/ggsegHistorical/",
   "codeRepository": "https://github.com/ggsegverse/ggsegHistorical",
   "issueTracker": "https://github.com/ggsegverse/ggsegHistorical/issues",
   "license": "https://spdx.org/licenses/CC-BY-NC-SA-4.0",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -144,7 +144,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "4780.869KB",
+  "fileSize": "4780.957KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegHistorical/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegHistorical/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegHistorical/actions/workflows/R-CMD-check.yaml"
